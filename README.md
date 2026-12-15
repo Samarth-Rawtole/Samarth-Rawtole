@@ -5,21 +5,23 @@ Samarth Rawtole, 17 years old, Founder at AvionexAI.<br><br>Real estate loses de
 ## 🌐 Socials:
 ### 🌐 Socials:
 
+### 🌐 Socials:
+
 <p align="left">
   <a href="https://instagram.com/samarth_rawtole_ai" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-D97757?style=for-the-badge&logo=instagram&logoColor=FAF9F5" alt="Instagram" />
+    <img src="https://img.shields.io/badge/Instagram-F4F3EE?style=for-the-badge&logo=instagram&logoColor=FAF9F5&labelColor=D97757" alt="Instagram" />
   </a>
   <a href="https://www.linkedin.com/in/samarthrawtole" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-D97757?style=for-the-badge&logo=linkedin&logoColor=FAF9F5" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-F4F3EE?style=for-the-badge&logo=linkedin&logoColor=FAF9F5&labelColor=D97757" alt="LinkedIn" />
   </a>
   <a href="https://x.com/SamarthRawtole" target="_blank">
-    <img src="https://img.shields.io/badge/X-D97757?style=for-the-badge&logo=x&logoColor=FAF9F5" alt="X" />
+    <img src="https://img.shields.io/badge/X-F4F3EE?style=for-the-badge&logo=x&logoColor=FAF9F5&labelColor=D97757" alt="X" />
   </a>
   <a href="mailto:hello@samarthrawtole.me" target="_blank">
-    <img src="https://img.shields.io/badge/Email-D97757?style=for-the-badge&logo=gmail&logoColor=FAF9F5" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-F4F3EE?style=for-the-badge&logo=gmail&logoColor=FAF9F5&labelColor=D97757" alt="Email" />
   </a>
   <a href="https://www.samarthrawtole.me/#contact" target="_blank">
-    <img src="https://img.shields.io/badge/Website-D97757?style=for-the-badge&logo=googlechrome&logoColor=FAF9F5" alt="Website" />
+    <img src="https://img.shields.io/badge/Website-F4F3EE?style=for-the-badge&logo=safari&logoColor=FAF9F5&labelColor=D97757" alt="Website" />
   </a>
 </p> 
 
