@@ -2,11 +2,13 @@
 Samarth Rawtole, 17 years old, Founder at AvionexAI.<br><br>Real estate loses deals to missed calls. A buyer calls at 11 pm from another time zone, nobody picks up, and the lead goes to a competitor.<br><br>I'm building AI Voice Calling Agents that answer every property inquiry instantly, qualify the buyer, check live calendar availability, book the viewing and appointment, 24/7, and send the details to WhatsApp and CRMs. My focus is Dubai and Indian real estate.<br><br>Building from Burhanpur, India. No team, shipping demos.
 
 
-<a href="https://instagram.com/samarth_rawtole_ai"><img src="https://img.shields.io/badge/Instagram-%23D97757.svg?style=for-the-badge&logo=Instagram&logoColor=white" height="32" /></a>  
-<a href="https://www.linkedin.com/in/samarthrawtole"><img src="https://img.shields.io/badge/LinkedIn-%23D97757.svg?style=for-the-badge&logo=linkedin&logoColor=white" height="32" /></a>  
-<a href="https://x.com/SamarthRawtole"><img src="https://img.shields.io/badge/X-%23D97757.svg?style=for-the-badge&logo=X&logoColor=white" height="32" /></a>  
-<a href="mailto:hello@samarthrawtole.me"><img src="https://img.shields.io/badge/Email-%23D97757.svg?style=for-the-badge&logo=Gmail&logoColor=white" height="32" /></a>  
-<a href="https://www.samarthrawtole.me/#contact"><img src="https://img.shields.io/badge/Website-%23D97757.svg?style=for-the-badge&logo=googlechrome&logoColor=white" height="32" /></a> 
+<p align="left">
+  <a href="https://instagram.com/samarth_rawtole_ai" target="_blank"><img src="socials/instagram.svg" alt="Instagram" /></a>&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/samarthrawtole" target="_blank"><img src="socials/linkedin.svg" alt="LinkedIn" /></a>&nbsp;&nbsp;
+  <a href="https://x.com/SamarthRawtole" target="_blank"><img src="socials/x.svg" alt="X" /></a>&nbsp;&nbsp;
+  <a href="mailto:hello@samarthrawtole.me"><img src="socials/email.svg" alt="Email" /></a>&nbsp;&nbsp;
+  <a href="https://www.samarthrawtole.me/#contact" target="_blank"><img src="socials/website.svg" alt="Website" /></a>
+</p>
 
 # 💻 Tech Stack:
 ![Python](https://img.shields.io/badge/python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
