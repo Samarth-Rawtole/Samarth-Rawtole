@@ -1,8 +1,7 @@
 # 💫 About Me:
-
-<a href="https://www.samarthrawtole.me/#contact" target="_blank">
-  <img src="socials/about-card.svg" alt="About Samarth Rawtole" width="100%" />
-</a>
+<p align="left">
+  <img src="about-card.svg" alt="About Samarth Rawtole" width="100%" />
+</p>
 
 
 <p align="left">
