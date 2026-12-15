@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="310" viewBox="0 0 760 310">
+  <defs>
+    
+    <filter id="neo-card" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000000" flood-opacity="0.45" />
+      <feDropShadow dx="0" dy="-1" stdDeviation="2" flood-color="#E58B6D" flood-opacity="0.16" />
+    </filter>
+
+    
+    <linearGradient id="claude-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D97757" />
+      <stop offset="100%" stop-color="#E89276" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect x="12" y="10" width="736" height="286" rx="22" fill="#1C1917" stroke="#3A2E2A" stroke-width="1.2" filter="url(#neo-card)" />
+
+  
+  <rect x="34" y="28" width="44" height="4" rx="2" fill="url(#claude-accent)" />
+
+  
+  <text x="90" y="35" fill="#F5EBE6" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="17" font-weight="700" letter-spacing="0.4">
+    About — Samarth Rawtole
+  </text>
+  <rect x="598" y="20" width="126" height="24" rx="12" fill="#2A221F" stroke="#D97757" stroke-opacity="0.45" stroke-width="1" />
+  <text x="661" y="36" text-anchor="middle" fill="#E89276" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="11" font-weight="600">
+    Founder @ AvionexAI
+  </text>
+
+  
+  <line x1="34" y1="54" x2="726" y2="54" stroke="#2F2623" stroke-width="1" />
+
+  
+  <text x="34" y="82" fill="#FAF5F2" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="14" font-weight="600">
+    Samarth Rawtole, 17 years old, Founder at AvionexAI.
+  </text>
+
+  
+  <text x="34" y="114" fill="#D6C7C1" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="13.5" font-weight="400">
+    Real estate loses deals to missed calls. A buyer calls at 11 pm from another time zone,
+  </text>
+  <text x="34" y="134" fill="#D6C7C1" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="13.5" font-weight="400">
+    nobody picks up, and the lead goes to a competitor.
+  </text>
+
+  
+  <text x="34" y="168" fill="#E7DDD8" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="13.5" font-weight="400">
+    I'm building AI Voice Calling Agents that answer every property inquiry instantly, qualify the
+  </text>
+  <text x="34" y="188" fill="#E7DDD8" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="13.5" font-weight="400">
+    buyer, check live calendar availability, book the viewing and appointment, 24/7, and send
+  </text>
+  <text x="34" y="208" fill="#E7DDD8" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="13.5" font-weight="400">
+    the details to WhatsApp and CRMs. My focus is Dubai and Indian real estate.
+  </text>
+
+  
+  <rect x="34" y="234" width="692" height="38" rx="12" fill="#251F1D" stroke="#362B27" stroke-width="1" />
+  <circle cx="52" cy="253" r="4" fill="#D97757" />
+  <text x="65" y="258" fill="#F0DFD8" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="12.5" font-weight="500" letter-spacing="0.2">
+    Building from Burhanpur, India. No team, shipping demos.
+  </text>
+</svg>
