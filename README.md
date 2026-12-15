@@ -5,7 +5,7 @@ Samarth Rawtole, 17 years old, Founder at AvionexAI.<br><br>Real estate loses de
 ## 🌐 Socials:
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/samarth_rawtole_ai)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/samarthrawtole)
-[![X]([https://shields.io](https://img.shields.io/twitter/follow/:user)](https://x.com/SamarthRawtole)
+[![X](https://img.shields.io/badge/X-%23000000.svg?logo=X&logoColor=white)](https://x.com/SamarthRawtole)
 [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:workbysamarth1301@gmail.com)
 [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@@samarth_rawtole) 
 
