@@ -3,23 +3,25 @@ Samarth Rawtole, 17 years old, Founder at AvionexAI.<br><br>Real estate loses de
 
 
 ## 🌐 Socials:
-<div align="left">
-  <a href="https://www.samarthrawtole.me/#contact">
-    <img src="https://img.shields.io/badge/Portfolio_&_Contact-161B22?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+### 🌐 Socials:
+
+<p align="left">
+  <a href="https://instagram.com/samarth_rawtole_ai" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-D97757?style=for-the-badge&logo=instagram&logoColor=FAF9F5" alt="Instagram" />
   </a>
-  <a href="https://x.com/SamarthRawtole">
-    <img src="https://img.shields.io/badge/X_(Twitter)-161B22?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+  <a href="https://www.linkedin.com/in/samarthrawtole" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-D97757?style=for-the-badge&logo=linkedin&logoColor=FAF9F5" alt="LinkedIn" />
   </a>
-  <a href="https://www.linkedin.com/in/samarthrawtole">
-    <img src="https://img.shields.io/badge/LinkedIn-161B22?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
+  <a href="https://x.com/SamarthRawtole" target="_blank">
+    <img src="https://img.shields.io/badge/X-D97757?style=for-the-badge&logo=x&logoColor=FAF9F5" alt="X" />
   </a>
-  <a href="https://instagram.com/samarth_rawtole_ai">
-    <img src="https://img.shields.io/badge/Instagram-161B22?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" />
+  <a href="mailto:hello@samarthrawtole.me" target="_blank">
+    <img src="https://img.shields.io/badge/Email-D97757?style=for-the-badge&logo=gmail&logoColor=FAF9F5" alt="Email" />
   </a>
-  <a href="mailto:hello@samarthrawtole.me">
-    <img src="https://img.shields.io/badge/Email-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
+  <a href="https://www.samarthrawtole.me/#contact" target="_blank">
+    <img src="https://img.shields.io/badge/Website-D97757?style=for-the-badge&logo=googlechrome&logoColor=FAF9F5" alt="Website" />
   </a>
-</div> 
+</p> 
 
 # 💻 Tech Stack:
 ![Python](https://img.shields.io/badge/python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
