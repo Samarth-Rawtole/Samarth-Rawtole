@@ -1,15 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="146" height="44" viewBox="0 0 146 44">
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="44" viewBox="0 0 96 44">
   <defs>
-    <filter id="neo-li" x="-15%" y="-15%" width="130%" height="130%">
+    <filter id="neo-x" x="-15%" y="-15%" width="130%" height="130%">
       <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.35" />
       <feDropShadow dx="-1.5" dy="-1.5" stdDeviation="2" flood-color="#F29B7E" flood-opacity="0.35" />
     </filter>
   </defs>
-  <rect x="6" y="5" width="134" height="34" rx="17" fill="#D97757" stroke="#E58B6D" stroke-width="1" filter="url(#neo-li)" />
-  <g transform="translate(20, 14)" fill="#FFFFFF">
-    <rect x="1" y="5.5" width="3" height="9.5" rx="0.8" />
-    <circle cx="2.5" cy="2.5" r="1.6" />
-    <path d="M6.5 5.5h2.9v1.3c.4-.8 1.5-1.5 3-1.5 2.4 0 3.6 1.5 3.6 4.2V15h-3v-4.9c0-1.2-.5-2-1.6-2-1 0-1.7.7-1.9 1.5-.1.2-.1.5-.1.8V15h-2.9V5.5z" />
-  </g>
-  <text x="42" y="26.5" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="13" font-weight="600" letter-spacing="0.3">LinkedIn</text>
+  <rect x="6" y="5" width="84" height="34" rx="17" fill="#D97757" stroke="#E58B6D" stroke-width="1" filter="url(#neo-x)" />
+  <path d="M22 15.5h2.5l4.2 5.6 4.9-5.6h2.3l-6.1 6.9 6.4 8.6h-2.5l-4.5-6-5.2 6h-2.3l6.4-7.3-6.1-8.2zm3.6 1.8l8.9 12h1.6l-8.9-12h-1.6z" fill="#FFFFFF" />
+  <text x="46" y="26.5" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="13.5" font-weight="700">X</text>
 </svg>
