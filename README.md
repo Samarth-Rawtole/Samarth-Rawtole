@@ -1,7 +1,5 @@
 # 💫 About Me:
-<p align="left">
-  <img src="socials/about-card.svg" alt="About Samarth Rawtole" width="100%" />
-</p>
+<img src="socials/about-card.svg" alt="About Samarth Rawtole" width="100%" />
 
 
 <p align="left">
