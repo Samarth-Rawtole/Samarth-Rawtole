@@ -1,1 +1,15 @@
-
+<svg xmlns="http://www.w3.org/2000/svg" width="152" height="44" viewBox="0 0 152 44">
+  <defs>
+    <filter id="neo-ig" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="2" dy="3" stdDeviation="2.5" flood-color="#000000" flood-opacity="0.35" />
+      <feDropShadow dx="-1.5" dy="-1.5" stdDeviation="2" flood-color="#F29B7E" flood-opacity="0.35" />
+    </filter>
+  </defs>
+  <rect x="6" y="5" width="140" height="34" rx="17" fill="#D97757" stroke="#E58B6D" stroke-width="1" filter="url(#neo-ig)" />
+  <g transform="translate(20, 14)" stroke="#FFFFFF" stroke-width="1.8" fill="none">
+    <rect x="1" y="1" width="14" height="14" rx="4" />
+    <circle cx="8" cy="8" r="3.2" />
+    <circle cx="12.3" cy="3.7" r="0.9" fill="#FFFFFF" stroke="none" />
+  </g>
+  <text x="43" y="26.5" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="13" font-weight="600" letter-spacing="0.3">Instagram</text>
+</svg>
