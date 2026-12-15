@@ -1,9 +1,13 @@
 # 💫 About Me:
-Samarth Rawtole, 17 years old, Founder at AvionexAI.<br><br>Real estate loses deals to missed calls. A buyer calls at 11 pm from another time zone, nobody picks up, and the lead goes to a competitor.<br><br>I'm building AI Voice Calling Agents that answer every property inquiry instantly, qualify the buyer, check live calendar availability, book the viewing and appointment, 24/7, and send the details to WhatsApp and CRMs. My focus is Dubai and Indian real estate.<br><br>Building from Burhanpur, India. No team, shipping demos, and learning Python to build my own voice-agent platform.
+Samarth Rawtole, 17 years old, Founder at AvionexAI.<br><br>Real estate loses deals to missed calls. A buyer calls at 11 pm from another time zone, nobody picks up, and the lead goes to a competitor.<br><br>I'm building AI Voice Calling Agents that answer every property inquiry instantly, qualify the buyer, check live calendar availability, book the viewing and appointment, 24/7, and send the details to WhatsApp and CRMs. My focus is Dubai and Indian real estate.<br><br>Building from Burhanpur, India. No team, shipping demos.
 
 
 ## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/samarth_rawtole_ai) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/samarthrawtole) [![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@@samarth_rawtole) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:workbysamarth1301@gmail.com) 
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/samarth_rawtole_ai)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/samarthrawtole)
+[![X]([https://shields.io](https://img.shields.io/twitter/follow/:user)](https://x.com/SamarthRawtole)
+[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:workbysamarth1301@gmail.com)
+[![Medium](https://img.shields.io/badge/Medium-12100E?logo=medium&logoColor=white)](https://medium.com/@@samarth_rawtole) 
 
 # 💻 Tech Stack:
 ![Python](https://img.shields.io/badge/python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
