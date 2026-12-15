@@ -1,5 +1,8 @@
 # 💫 About Me:
-Samarth Rawtole, 17 years old, Founder at AvionexAI.<br><br>Real estate loses deals to missed calls. A buyer calls at 11 pm from another time zone, nobody picks up, and the lead goes to a competitor.<br><br>I'm building AI Voice Calling Agents that answer every property inquiry instantly, qualify the buyer, check live calendar availability, book the viewing and appointment, 24/7, and send the details to WhatsApp and CRMs. My focus is Dubai and Indian real estate.<br><br>Building from Burhanpur, India. No team, shipping demos.
+
+<a href="https://www.samarthrawtole.me/#contact" target="_blank">
+  <img src="socials/about-card.svg" alt="About Samarth Rawtole" width="100%" />
+</a>
 
 
 <p align="left">
