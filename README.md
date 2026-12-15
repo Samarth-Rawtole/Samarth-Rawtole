@@ -2,26 +2,23 @@
 Samarth Rawtole, 17 years old, Founder at AvionexAI.<br><br>Real estate loses deals to missed calls. A buyer calls at 11 pm from another time zone, nobody picks up, and the lead goes to a competitor.<br><br>I'm building AI Voice Calling Agents that answer every property inquiry instantly, qualify the buyer, check live calendar availability, book the viewing and appointment, 24/7, and send the details to WhatsApp and CRMs. My focus is Dubai and Indian real estate.<br><br>Building from Burhanpur, India. No team, shipping demos.
 
 
-## 🌐 Socials:
-### 🌐 Socials:
-
-### 🌐 Socials:
+### 🌐 Socials
 
 <p align="left">
   <a href="https://instagram.com/samarth_rawtole_ai" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-F4F3EE?style=for-the-badge&logo=instagram&logoColor=FAF9F5&labelColor=D97757" alt="Instagram" />
-  </a>
+    <img src="./socials/instagram.svg" alt="Instagram" height="42" />
+  </a>&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/samarthrawtole" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-F4F3EE?style=for-the-badge&logo=linkedin&logoColor=FAF9F5&labelColor=D97757" alt="LinkedIn" />
-  </a>
+    <img src="./socials/linkedin.svg" alt="LinkedIn" height="42" />
+  </a>&nbsp;&nbsp;
   <a href="https://x.com/SamarthRawtole" target="_blank">
-    <img src="https://img.shields.io/badge/X-F4F3EE?style=for-the-badge&logo=x&logoColor=FAF9F5&labelColor=D97757" alt="X" />
-  </a>
-  <a href="mailto:hello@samarthrawtole.me" target="_blank">
-    <img src="https://img.shields.io/badge/Email-F4F3EE?style=for-the-badge&logo=gmail&logoColor=FAF9F5&labelColor=D97757" alt="Email" />
-  </a>
+    <img src="./socials/x.svg" alt="X" height="42" />
+  </a>&nbsp;&nbsp;
+  <a href="mailto:hello@samarthrawtole.me">
+    <img src="./socials/email.svg" alt="Email" height="42" />
+  </a>&nbsp;&nbsp;
   <a href="https://www.samarthrawtole.me/#contact" target="_blank">
-    <img src="https://img.shields.io/badge/Website-F4F3EE?style=for-the-badge&logo=safari&logoColor=FAF9F5&labelColor=D97757" alt="Website" />
+    <img src="./socials/website.svg" alt="Website" height="42" />
   </a>
 </p> 
 
